@@ -36,7 +36,11 @@ serde_json = "1.0"
 
 
 # HTTP client
-reqwest = { version = "0.12", features = ["json", "stream"] }
+reqwest = { version = "0.12", default-features = false, features = [
+    "rustls-tls-native-roots",
+    "json",
+    "stream",
+] }
 
 # Error handling
 anyhow = "1.0"
